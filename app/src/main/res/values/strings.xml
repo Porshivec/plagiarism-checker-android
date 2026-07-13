@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plagiarism Checker & To-Do</string>
+    
+    <!-- Plagiarism App Strings -->
+    <string name="welcome_title">Добро пожаловать!</string>
+    <string name="welcome_subtitle">Приложение для проверки плагиата и уникализации текстов с ИИ</string>
+    <string name="upload_file">📄 Загрузить файл</string>
+    <string name="check_history">📋 История проверок</string>
+    <string name="settings">⚙️ Настройки</string>
+    <string name="about_app">ℹ️ О приложении</string>
+    <string name="check_plagiarism">Проверить плагиат</string>
+    <string name="print_document">Печать документа</string>
+    <string name="paraphrase_text">Переработать текст</string>
+    
+    <!-- To-Do List Strings -->
+    <string name="todo_app_name">📝 To-Do List</string>
+    <string name="tasks">Задачи</string>
+    <string name="create">Создать</string>
+    <string name="categories">Категории</string>
+    <string name="statistics">Статистика</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="add_category">Добавить категорию</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="total_tasks">Всего задач</string>
+    <string name="completed_tasks">Завершенных задач</string>
+    <string name="completion_percentage">Процент выполнения</string>
+    <string name="by_priorities">По приоритетам</string>
+    <string name="high_priority">🔴 Высокий</string>
+    <string name="medium_priority">🟡 Средний</string>
+    <string name="low_priority">🟢 Низкий</string>
+    <string name="search_tasks">🔍 Поиск задач...</string>
+    <string name="all_tasks">Все</string>
+    <string name="active_tasks">Активные</string>
+    <string name="completed">Завершенные</string>
+    <string name="no_description">Нет описания</string>
+    <string name="no_due_date">Нет даты</string>
+    <string name="task_created">Задача создана!</string>
+    <string name="category_created">Категория создана!</string>
+    <string name="category_deleted">Категория удалена</string>
+    <string name="enter_task_title">Пожалуйста, введите название задачи</string>
+    <string name="enter_category_name">Пожалуйста, введите название</string>
+    <string name="error">Ошибка: </string>
+</resources>
